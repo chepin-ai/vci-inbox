@@ -1,8 +1,8 @@
-== clone ci-control 2026-12-09T18:18:10Z
+== clone ci-control 2026-12-10T20:03:54Z
 Cloning into bare repository '/tmp/mir'...
 remote: Invalid username or token. Password authentication is not supported for Git operations.
 fatal: Authentication failed for 'https://github.com/chepin-ai/ci-control.git/'
-/home/runner/work/_temp/625f7a69-114c-4b9c-82de-f21ca8e5cd0c.sh: line 6: cd: /tmp/mir: No such file or directory
+/home/runner/work/_temp/ec2950cd-5167-4145-b091-a1144dab51ef.sh: line 6: cd: /tmp/mir: No such file or directory
 == push mirror
 fatal: not a git repository (or any of the parent directories): .git
 push_rc=0
